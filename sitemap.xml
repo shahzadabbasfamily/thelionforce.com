@@ -1,61 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
   <url>
     <loc>https://thelionforce.com/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>1.0</priority>
   </url>
-
+  <url>
+    <loc>https://thelionforce.com/usa.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.95</priority>
+  </url>
   <url>
     <loc>https://thelionforce.com/uk.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/mena.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.9</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/turkey.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/cca.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/italy.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/france.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/germany.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
-<url>
-    <loc>https://thelionforce.com/philippines.html</loc>
-  </url>
-
-<url>
+  <url>
     <loc>https://thelionforce.com/netherland.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-  
-<url>
+  <url>
+    <loc>https://thelionforce.com/philippines.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thelionforce.com/malaysia.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
   <url>
     <loc>https://thelionforce.com/japan.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
+  <url>
+    <loc>https://thelionforce.com/au.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
+  </url>
   <url>
     <loc>https://thelionforce.com/brazil.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.8</priority>
   </url>
-
-<url>
-    <loc>https://thelionforce.com/au.html</loc>
+  <url>
+    <loc>https://thelionforce.com/awards.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.5</priority>
   </url>
-
-  
+  <url>
+    <loc>https://thelionforce.com/blog/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thelionforce.com/blog/what-is-a-tiktok-live-agency.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://thelionforce.com/blog/how-to-join-a-tiktok-live-agency.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <priority>0.7</priority>
+  </url>
 </urlset>
